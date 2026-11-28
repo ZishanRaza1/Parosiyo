@@ -1,0 +1,242 @@
+{
+  "project_name": "Parosiyo - Multi-Tenant Indian Restaurant & QR Ordering SaaS",
+  "theme": "light_primary_with_high_contrast_kds",
+  "archetype": "Modern Organic Fresh (Clean Navy, Warm Slate, Emerald Fresh, Warm Amber, Spiced Crimson)",
+  "fonts": {
+    "heading": "Outfit Variable",
+    "body": "Plus Jakarta Sans Variable",
+    "mono": "Geist Mono Variable",
+    "import_statement": "@import \"@fontsource-variable/outfit\";\n@import \"@fontsource-variable/plus-jakarta-sans\";\n@import \"@fontsource-variable/geist-mono\";",
+    "css_tokens": {
+      "--font-sans": "'Plus Jakarta Sans Variable', sans-serif",
+      "--font-heading": "'Outfit Variable', sans-serif",
+      "--font-mono": "'Geist Mono Variable', monospace"
+    }
+  },
+  "typography": {
+    "scale_px": {
+      "display": 52,
+      "h1": 40,
+      "h2": 30,
+      "h3": 22,
+      "h4": 18,
+      "body": 15,
+      "caption": 13
+    },
+    "letter_spacing": {
+      "display": "-0.03em",
+      "h1": "-0.025em",
+      "h2": "-0.02em",
+      "h3": "-0.015em",
+      "overline": "0.15em",
+      "body": "0em"
+    }
+  },
+  "colors": {
+    "accent": "#0D825E",
+    "on_accent": "#FFFFFF",
+    "brand_navy": "#0F172A",
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569",
+        "roles": {
+          "link": "#0D825E",
+          "error": "#BE123C",
+          "success": "#047857",
+          "warning": "#B45309"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "link": "#0D825E",
+          "error": "#DC2626",
+          "success": "#059669",
+          "border": "#E2E8F0"
+        }
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#0B1120",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "link": "#34D399",
+          "error": "#F87171",
+          "success": "#34D399"
+        }
+      },
+      {
+        "name": "kds_board",
+        "kind": "solid",
+        "bg": "#0B132B",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#94A3B8",
+        "roles": {
+          "card_bg": "#1C2541",
+          "card_border": "#3A506B",
+          "ready_bg": "#064E3B",
+          "ready_text": "#6EE7B7",
+          "preparing_bg": "#1E3A8A",
+          "preparing_text": "#93C5FD",
+          "pending_bg": "#78350F",
+          "pending_text": "#FDE68A"
+        }
+      },
+      {
+        "name": "customer_mobile_sheet",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "veg_badge_bg": "#ECFDF5",
+          "veg_badge_border": "#059669",
+          "veg_badge_text": "#065F46",
+          "nonveg_badge_bg": "#FFF1F2",
+          "nonveg_badge_border": "#E11D48",
+          "nonveg_badge_text": "#9F1239",
+          "price_text": "#0F172A"
+        }
+      },
+      {
+        "name": "hero",
+        "kind": "gradient",
+        "contrast_against": "#0F172A",
+        "guarantee": "scrim: linear-gradient(135deg, rgba(15,23,42,0.92) 0%, rgba(30,41,59,0.88) 100%)",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#CBD5E1",
+        "roles": {
+          "link": "#34D399",
+          "error": "#FDA4AF",
+          "success": "#6EE7B7"
+        }
+      }
+    ]
+  },
+  "entry_surfaces": {
+    "/": "editorial split landing — value proposition & live interactive mode switchers left, seeded live preview cards right",
+    "/login": "clean branded centered split card with quick-demo role switches (Owner, Waiter, Kitchen Kiosk, Customer Table 4)",
+    "/register": "two-step restaurant onboarding with visual Order Routing preference selection cards (Direct vs Staff-Mediated)"
+  },
+  "interfaces": {
+    "customer_mobile_ordering": {
+      "viewport": "mobile-first centered container (max-w-md mx-auto) or full responsive",
+      "header": "Restaurant branding logo, table number pill ('Table 4 - Active Session'), search bar, category quick tabs",
+      "session_guard": {
+        "active": "Full interactive ordering with item customization, add to cart (+/-), cart drawer, and order submit",
+        "inactive": "View-only menu banner with amber alert 'Ask your waiter to start your table session' (ordering buttons disabled with clear prompt)"
+      },
+      "item_card": "Vegetarian/Non-Vegetarian square green/red dot badge (Indian FSSAI standard style), high-res photo, title, INR price (₹), description, and robust 'Add' or Qty increment pill button",
+      "tracking": "Live timeline of order statuses (Pending -> Accepted -> Preparing in Kitchen -> Ready -> Served) with estimated time and table session bill summary"
+    },
+    "restaurant_dashboard": {
+      "layout": "Sidebar navigation (Collapsible on tablet/mobile) + top bar with active status toggle (Open/Closed) and Quick table switcher",
+      "sections": [
+        "Live Orders Inbox (Real-time incoming orders with Accept/Reject, kitchen routing, audio/visual pulse)",
+        "Tables & QR Manager (Visual table map with session status, start/end session, QR token generator, Printable QR cards & PDF/Canvas preview)",
+        "Menu & Category Management (CRUD with Indian category tags, Veg/Non-Veg filter, availability toggle, price in ₹, custom image upload/selector)",
+        "Staff & Roles (Waiter invitations, Manager access, 4-digit Kitchen PIN configuration)",
+        "Settings & Routing Rules (Direct to Kitchen vs Staff-Mediated mode, GST/Tax percentage, discount rules, restaurant profile & logo)"
+      ]
+    },
+    "kitchen_display_system": {
+      "layout": "High-contrast tablet board with massive touch targets (min 48px), dark navy backdrop (#0B132B)",
+      "order_card": {
+        "header": "Table # prominently displayed in 28px bold, Order #, elapsed timer with amber/red urgency threshold",
+        "items": "High-legibility item lists with large quantities (e.g. '2x Paneer Tikka'), bold special instructions highlighted in amber box",
+        "actions": "Massive 1-tap state buttons: 'Start Preparing' (Blue) -> 'Mark Ready' (Emerald Green) -> 'Served'"
+      },
+      "auth": "Instant PIN-pad / Quick Access code for kitchen tablets with zero friction"
+    }
+  },
+  "image_urls": {
+    "food_items": [
+      {
+        "url": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwyfHxpbmRpYW4lMjByZXN0YXVyYW50JTIwZGlzaCUyMGZvb2R8ZW58MHx8fHwxNzk1Njc3MTg4fDA&ixlib=rb-4.1.0&q=85",
+        "category": "starters",
+        "name": "Paneer Tikka Sizzler",
+        "is_veg": true,
+        "price": 320
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1691171047323-37acec85fc84?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHw0fHxiaXJ5YW5pJTIwcGFuZWVyJTIwZG9zYXxlbnwwfHx8fDE3OTU2NzcxODh8MA&ixlib=rb-4.1.0&q=85",
+        "category": "biryani",
+        "name": "Hyderabadi Dum Biryani",
+        "is_veg": false,
+        "price": 380
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1708793873401-e8c6c153b76a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHw0fHxpbmRpYW4lMjByZXN0YXVyYW50JTIwZGlzaCUyMGZvb2R8ZW58MHx8fHwxNzk1Njc3MTg4fDA&ixlib=rb-4.1.0&q=85",
+        "category": "curries",
+        "name": "Butter Chicken Deluxe",
+        "is_veg": false,
+        "price": 420
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1767114915989-c6ab3c8fc42e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjByZXN0YXVyYW50JTIwZGlzaCUyMGZvb2R8ZW58MHx8fHwxNzk1Njc3MTg4fDA&ixlib=rb-4.1.0&q=85",
+        "category": "combos",
+        "name": "Royal Dal Makhani & Jeera Rice Thali",
+        "is_veg": true,
+        "price": 340
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1691171047312-d809eccef46d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA0MTJ8MHwxfHNlYXJjaHwyfHxiaXJ5YW5pJTIwcGFuZWVyJTIwZG9zYXxlbnwwfHx8fDE3OTU2NzcxODh8MA&ixlib=rb-4.1.0&q=85",
+        "category": "south_indian",
+        "name": "Crispy Ghee Podi Dosa",
+        "is_veg": true,
+        "price": 190
+      }
+    ],
+    "restaurant_ambiance": [
+      {
+        "url": "https://images.unsplash.com/photo-1728761390316-935ffeb3fbcc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxyZXN0YXVyYW50JTIwaW50ZXJpb3IlMjBjYWZlfGVufDB8fHx8MTc5NTY3NzE4OHww&ixlib=rb-4.1.0&q=85",
+        "description": "Modern bistro dining ambiance for landing page and restaurant header"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1648462908676-8305f0eff8e0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwyfHxyZXN0YXVyYW50JTIwaW50ZXJpb3IlMjBjYWZlfGVufDB8fHx8MTc5NTY3NzE4OHww&ixlib=rb-4.1.0&q=85",
+        "description": "Warm restaurant dining tables with natural light"
+      }
+    ]
+  },
+  "motion_and_interactions": {
+    "engine": "tw-animate-css & subtle CSS transitions",
+    "rules": [
+      "No transition: all; use transition-colors, transition-transform, transition-opacity",
+      "Touch feedback on mobile: active:scale-95 on order and add-to-cart buttons",
+      "KDS live alert pulse: subtle emerald or amber border pulse when new order arrives",
+      "Staggered menu list load on category switch for fluid feel"
+    ]
+  },
+  "accessibility": {
+    "contrast_standard": "WCAG AA (minimum 4.5:1 text, 3:1 graphical icons/borders)",
+    "currency_formatting": "Always format Indian Rupees using ₹ symbol with standard Indian numbering where applicable (e.g. ₹1,250)",
+    "veg_indicators": "Dual visual cue: Green circle inside green outlined square for Vegetarian, Brown/Red triangle or solid circle inside red outlined square for Non-Vegetarian + textual aria-label ('Vegetarian', 'Non-Vegetarian')",
+    "touch_targets": "Minimum 44px x 44px on mobile customer UI and minimum 52px on KDS tablet board",
+    "data_testids": "Strict kebab-case role-based testid attributes on all interactive elements (buttons, inputs, status pills, tabs, cards)"
+  },
+  "instructions_to_main_agent": [
+    "Template is farm-ts: FastAPI backend (`backend/`) and React 19 Vite frontend (`frontend/`). Run both under the supervisor already active.",
+    "Implement the single unified React application with seamless role switching and direct URL routing: `/` (Landing/Home), `/menu/:restaurantId/:tableNumber` (Customer mobile QR flow with session check), `/order-status/:orderId` (Customer live tracking), `/dashboard` (Manager/Owner dashboard with sidebar tabs for Orders, Tables, Menu, Staff, Settings), `/kds` (Kitchen Display System with PIN login), `/login`, `/register` (with onboarding routing mode selection).",
+    "Preload rich Indian restaurant seed data for 'Spice Symphony Grand' and 'Chai & Chutney Café' with realistic menu items, categories (Starters, Tandoor, Main Course, Biryani & Rice, Breads, Beverages, Desserts), active tables, seeded orders in various states (pending_staff, pending_kitchen, preparing, ready, served).",
+    "Ensure table session validation is strictly respected: if a table session is inactive, show the view-only banner 'Ask your waiter to start your table session' with order buttons disabled. Allow staff in the dashboard to 'Start Session' and 'End Session & Settle Bill'.",
+    "Support both Order Routing modes in Settings: Direct (Customer Order -> Direct to KDS) and Staff-Mediated (Customer Order -> Waiter/Staff inbox must Accept before it reaches KDS).",
+    "Include quick demo role-switcher floating pill on dev/preview so reviewers can instantly jump between Customer Table 4, Manager Dashboard, Waiter Inbox, and Kitchen Tablet.",
+    "Add printable / scannable QR code generator for tables with live test URLs that simulate scanning the physical QR sticker."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+    "anti_slop": "Avoid generic SaaS gradients, sterile grey boxes, or unstyled tables. Use authentic Indian culinary warmth paired with crisp modern SaaS density.",
+    "icons": "Use lucide-react exclusively. No generic emoji icons in place of UI glyphs.",
+    "toasts": "Use sonner (<Toaster /> placed once in layout/app, call toast.success/toast.error).",
+    "testing": "Add data-testid attributes to all buttons, navigation items, inputs, tables, and status pills."
+  }
+}
